@@ -8,6 +8,8 @@ import sys
 from downloader import YouTubeDownloader
 
 
+import utils.transport
+import utils.session
 def clear_screen():
     """Clear the terminal screen."""
     os.system('cls' if os.name == 'nt' else 'clear')
